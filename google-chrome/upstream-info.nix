@@ -9,12 +9,12 @@
   };
   stable = {
     chromedriver = {
-      hash_darwin = "sha256-WT3tzb8u/X8o5LM0iHnE+5xrwDtk9mzGrpQXCe5jKAM=";
-      hash_darwin_aarch64 = "sha256-f5ZT+Z/ybEZJ3X3HccDFooJI2Dbdi65ucSJ7PTXP1kI=";
-      hash_linux = "sha256-r6vC0Phmr02eIJOJ+TDONLXy02X7G2yDh0hFzBI7Di4=";
-      version = "158.0.8127.88";
+      hash_darwin = "sha256-rlUK7qQg/VPmkIm/M3mqAN51hq1+uSN7Uzx0/mlBpa4=";
+      hash_darwin_aarch64 = "sha256-FR9sfGBITM0KuPkcRiPvsMydn4XCrSIJJpTagXLpw0c=";
+      hash_linux = "sha256-GucuLuprkWhXkvXxklj8molmPTHDeaHi0MTbrz4affQ=";
+      version = "158.0.8127.91";
     };
-    hash_deb_amd64 = "sha256-play2wCoy38ToddU9qrZH4QBSQZFLG37fz6tkwNdoDs=";
-    version = "158.0.8127.88";
+    hash_deb_amd64 = "sha256-+tgkZAzyLDDQEHlS5PpyXaMH4knjQB/85nEG6SKdbHg=";
+    version = "158.0.8127.107";
   };
 }
