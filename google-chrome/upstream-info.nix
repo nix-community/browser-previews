@@ -1,7 +1,7 @@
 {
   beta = {
-    hash_deb_amd64 = "sha256-v8WaykX1EK/mmGuRFdBoqektvJDL/zAiX1pnoehaC64=";
-    version = "159.0.8154.33";
+    hash_deb_amd64 = "sha256-Dw4TiK7Mpr/KcWI0eM3gaRicSw8Iut7gslkCz5YDSUs=";
+    version = "160.0.8195.7";
   };
   dev = {
     hash_deb_amd64 = "sha256-bz1zgX8gdMK3NN+lgydEYdx0heogSKhimKEQa+ZsSsU=";
