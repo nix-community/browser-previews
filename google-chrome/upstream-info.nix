@@ -4,8 +4,8 @@
     version = "160.0.8195.7";
   };
   dev = {
-    hash_deb_amd64 = "sha256-bz1zgX8gdMK3NN+lgydEYdx0heogSKhimKEQa+ZsSsU=";
-    version = "160.0.8171.0";
+    hash_deb_amd64 = "sha256-s9YmIUh4L6cWOkIT6xZdRKg8DWj3KffxrI/EvOzaOZ4=";
+    version = "161.0.8198.0";
   };
   stable = {
     chromedriver = {
